@@ -12,7 +12,7 @@ cask "hypermac" do
   app "HyperMac.app"
 
   caveats <<~EOS
-    Bản phát hành dùng chữ ký tự ký. macOS có thể yêu cầu xác nhận khi mở app lần đầu.
-    Xem hướng dẫn mở app tại #{homepage}.
+    This release is self-signed. macOS may ask you to approve it the first time you open it.
+    See the upstream instructions for opening HyperMac at #{homepage}.
   EOS
 end
